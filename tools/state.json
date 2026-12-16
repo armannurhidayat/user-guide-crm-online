@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "tz",
+      "value": "Asia/Jakarta",
+      "domain": "localhost",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "frontend_lang",
+      "value": "en_US",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1828790528.818028,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session_id",
+      "value": "5ec3dd43350a0508a5b1dbfe01c30595cca24439",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1797859330.700898,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cids",
+      "value": "1",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1828790530.544108,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://localhost:8016",
+      "localStorage": [
+        {
+          "name": "multi_tab.http_localhost_8016.heartbeat",
+          "value": "1797254530543"
+        },
+        {
+          "name": "presence.focus",
+          "value": "true"
+        },
+        {
+          "name": "presence.lastPresence",
+          "value": "1797254528919"
+        },
+        {
+          "name": "multi_tab.http_localhost_8016.lastPresenceByTab",
+          "value": "{}"
+        },
+        {
+          "name": "multi_tab.http_localhost_8016.main",
+          "value": "true"
+        },
+        {
+          "name": "multi_tab.http_localhost_8016.last_notification_id",
+          "value": "193001"
+        }
+      ]
+    }
+  ]
+}

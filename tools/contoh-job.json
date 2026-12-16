@@ -1,0 +1,6 @@
+[
+  {"file": "01-radar/01-radar-kanban.png", "url": "#action=vit_sales_radar_2_inherit.action_vit_radar_prospecting", "wait": ".o_kanban_view"},
+  {"file": "01-radar/06-radar-tab-sales-activity.png", "url": "#id=71&model=vit.radar&view_type=form&action=vit_sales_radar_2_inherit.action_vit_radar_prospecting", "wait": ".o_form_view", "clicks": ["a.nav-link:has-text('Sales Activity')"], "h": 1100},
+  {"file": "04-wor/11-wor-document-list.png", "url": "#action=vit_sales_wor.action_server_open_wor_attachment", "wait": ".o_list_view", "search": "26154", "searchField": "WOR"},
+  {"file": "09-print/05-print-pi.png", "raw": "/report/html/vit_sales_pi_inherit.pi_taka_report/24", "fullPage": true}
+]
