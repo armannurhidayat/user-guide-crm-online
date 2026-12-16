@@ -43,16 +43,17 @@ GROUPS = [
         ("11-konfigurasi.md", "11", "Konfigurasi & Master Data"),
         ("12-faq-error.md", "12", "FAQ & Pesan Error"),
     ]),
-    ("Demo", [
-        ("demo/skenario-demo-crm-sales.md", "D1", "Skenario Demo CRM & Sales"),
-        ("demo/review-akses-dev.md", "D2", "Review Akses User (dev)"),
-        ("demo/akses-user-lokal.md", "D3", "Akses User Demo (lokal)"),
-        ("demo/hasil-gladi-lokal.md", "D4", "Hasil Gladi (lokal)"),
-    ]),
-    ("Lampiran", [
-        ("lampiran-rencana-video.md", "L1", "Rencana Video"),
-        ("lampiran-catatan-temuan.md", "L2", "Catatan Temuan (IT/Admin)"),
-    ]),
+    # Disembunyikan dari index.html (hanya untuk developer / tim internal):
+    # ("Demo", [
+    #     ("demo/skenario-demo-crm-sales.md", "D1", "Skenario Demo CRM & Sales"),
+    #     ("demo/review-akses-dev.md", "D2", "Review Akses User (dev)"),
+    #     ("demo/akses-user-lokal.md", "D3", "Akses User Demo (lokal)"),
+    #     ("demo/hasil-gladi-lokal.md", "D4", "Hasil Gladi (lokal)"),
+    # ]),
+    # ("Lampiran", [
+    #     ("lampiran-rencana-video.md", "L1", "Rencana Video"),
+    #     ("lampiran-catatan-temuan.md", "L2", "Catatan Temuan (IT/Admin)"),
+    # ]),
 ]
 
 # The real end-to-end flow, as told by the demo story in README.md
